@@ -5,6 +5,6 @@ Frequently asked questions
 ## Where I can get Mysterium Network node software?
 
 You can download node image directly from docker hub:
-
-   docker pull mysteriumnetwork/mysterium-node
-
+````bash
+docker pull mysteriumnetwork/mysterium-node
+````
