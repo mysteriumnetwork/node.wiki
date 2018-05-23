@@ -34,7 +34,7 @@ It is suggested to run a node on a decent network connection to give VPN users b
 
 This usually means that You are trying to connect to wrong discovery service or service itself is closed for Your IP
 
-Consider running Your own discovery which is available [here](https://github.com/MysteriumNetwork/api)
+Consider running Your own discovery at the moment which is available [here](https://github.com/MysteriumNetwork/api)
 
 ## Can You whitelist my node's IP for Testnet?
 
