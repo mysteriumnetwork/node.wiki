@@ -1,8 +1,8 @@
-Frequently asked questions
+# Frequently asked questions
 
 [Where I can get Mysterium Network node software?](#where-i-can-get-mysterium-network-node-software)
 
-[[What is current state of the project?|#what-is-current-state-of-the-project]]
+[What is current state of the project?(#what-is-current-state-of-the-project)
 
 ## What is current state of the project?
 
