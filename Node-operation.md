@@ -2,6 +2,8 @@
 
 [What are system requirements to run a node](#node-system-requirements)
 
+[I am getting "403 Forbidden" error](#i-am-getting-403-forbidden-error)
+
 ## Running node as docker image on Testnet
 
 Ensure that You have the latest version:
@@ -25,3 +27,9 @@ Since Mysterium Network node is written in `go` its memory footprint is quite sm
 Minimum resources we tested with was 1GB of RAM. 
 
 It is suggested to run a node on a decent network connection to give VPN users best experiance. 
+
+## I am getting "403 Forbidden" error
+
+This usually means that You are trying to connect to wrong discovery service or service itself is closed for Your IP
+
+Consider running Your own discovery which is available [here](https://github.com/MysteriumNetwork/api)
