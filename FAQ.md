@@ -26,7 +26,7 @@ You can download node image directly from docker hub:
 ```shell
 # docker pull mysteriumnetwork/mysterium-node
 ```
-It will download latest version of node
+It will download latest version of node.
 
 ### Sources
 
