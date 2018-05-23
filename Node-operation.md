@@ -38,4 +38,4 @@ Consider running Your own discovery which is available [here](https://github.com
 
 ## Can You whitelist my node's IP for Testnet?
 
-Not at the moment, but we will make our discovery service more open to 3rd party testers soon.
+Not at the moment, but we will make our discovery service more open to 3rd party node testers soon.
