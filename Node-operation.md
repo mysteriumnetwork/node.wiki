@@ -13,3 +13,9 @@ Run node with openvpn service on port 1194
 ```shell
 # docker run --cap-add NET_ADMIN --net host --publish "1194:1194" --name mysterium-node -d mysteriumnetwork/mysterium-node
 ```
+## Node system requirements
+
+Current node binaries should run on x86-64 linux architecture. Other architectures might work, but are not being tested.
+We test our docker images on Ubuntu 16.04, Debian 9 and CentOS 7 
+
+To be able to run docker image, Your OS should support docker. This usually means that Your OS should have linux kernel version >= 3.10
