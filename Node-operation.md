@@ -6,6 +6,8 @@
 
 [Can You whitelist my node's IP for Testnet?](#can-you-whitelist-my-nodes-ip-for-testnet)
 
+[What client software to use with Mysterium Network node?]()
+
 ## Running node as docker image on Testnet
 
 Ensure that You have the latest version:
@@ -39,3 +41,9 @@ Consider running Your own discovery at the moment which is available [here](http
 ## Can You whitelist my node's IP for Testnet?
 
 Not at the moment, but we will make our discovery service more open to 3rd party node testers soon.
+
+## What client software to use with Mysterium Network node?
+
+Mysterium team created client software called "Mysterion" and it is available[here](https://github.com/MysteriumNetwork/mysterion). It is in active development and currently is available only via github sources. Currently just our alpha testers are able to download binary package for macOS. 
+
+You can fill out a [form](https://docs.google.com/forms/d/e/1FAIpQLSfrqlGA2CwEzl24jjHsWC1b6IFcp-H5P6sx5d3j226PYNCgDQ/viewform) for our alpha test client. 
