@@ -4,6 +4,8 @@
 
 [I am getting "403 Forbidden" error](#i-am-getting-403-forbidden-error)
 
+[Can You whitelist my node's IP for Testnet?](#can-you-whitelist-my-nodes-ip-for-testnet)
+
 ## Running node as docker image on Testnet
 
 Ensure that You have the latest version:
@@ -33,3 +35,7 @@ It is suggested to run a node on a decent network connection to give VPN users b
 This usually means that You are trying to connect to wrong discovery service or service itself is closed for Your IP
 
 Consider running Your own discovery which is available [here](https://github.com/MysteriumNetwork/api)
+
+## Can You whitelist my node's IP for Testnet?
+
+Not at the moment, but we will make our discovery service more open to 3rd party testers soon.
