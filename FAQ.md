@@ -40,4 +40,4 @@ Latest stable versions can be found in [releases](https://github.com/MysteriumNe
 
 ## How should I run node software?
 
-Go to dedicated FAQ section on how to [[operate|#node-operation]] a node.
+Go to dedicated FAQ section on how to [[operate|node-operation]] a node.
