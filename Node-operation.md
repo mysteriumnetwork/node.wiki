@@ -55,7 +55,21 @@ You can also use lightweight cli client available form node repository. If you h
 # cd github.com/mysterium/node
 # ./bin/client_build; ./bin/client_run_cli
 ```
+Currently only macOS is properly supported, but other platforms 
 
 ## I launched a node, how to know if it is working?
 
-Best is to test with a client.
+Best is to test with a client. Still there are other ways to be reasonably sure. 
+If you run your node via docker, check its status and logs: 
+```shell
+# docker ps
+# docker logs -f mysterium-node
+```
+You should see `mysterium-node` container running. If not, check the logs. You should see something like this: 
+```
+...
+[Mysterium.api] Identity registered: 0x4cd126119cd14e38c90e34dd8b6e0e2174b71123
+[Mysterium.api] Proposal pinged for node: 0x4cd126119cd14e38c90e34dd8b6e0e2174b71123
+...
+```
+It means that node successfully registered to discovery and its service proposal is available for mysterium network clients. 
