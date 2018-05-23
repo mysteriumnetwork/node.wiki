@@ -1,1 +1,2 @@
-Welcome to the node wiki!
+Welcome to the Mysterium Network node wiki!
+
