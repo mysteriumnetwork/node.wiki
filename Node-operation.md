@@ -1,4 +1,5 @@
 [Running node as docker image](#running-node-as-docker-image)
+[What are system requirements to run a node](#node-system-requirements)
 
 ## Running node as docker image on Testnet
 ```shell
