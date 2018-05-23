@@ -8,7 +8,9 @@
 
 [What client software to use with Mysterium Network node?](#what-client-software-to-use-with-mysterium-network-node)
 
-[I launched a node, how to know if it is working?](#node)
+[I launched a node, how to know if it is working?](#i-launched-a-node-how-to-know-if-it-is-working)
+
+[In logs I see client's attempts, but it does not fully connect](#)
 
 ## Running node as docker image on Testnet
 
@@ -73,3 +75,8 @@ You should see `mysterium-node` container running. If not, check the logs. You s
 ...
 ```
 It means that node successfully registered to discovery and its service proposal is available for mysterium network clients. 
+
+## In logs I see client's attempts, but it does not fully connect
+
+There might be many things, but most frequent is firewall. Check that _ip_forwarding_ is enabled on a host and that UDP service port (1194 by default) is allowed from outside. 
+  
