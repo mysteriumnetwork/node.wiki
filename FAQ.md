@@ -10,7 +10,7 @@ Currently project is in alpha state. Meaning that it is still under heavy develo
 At the moment node discovery service is centralised and open only to development team.
 Anyone can try out running Mystermium Network node, but they will also need their own discovery service for this. Current discovery service falls under api project name and is available [here](https://github.com/MysteriumNetwork/api).
 
-As with node itself. Latest api version can be downloaded from [releases](https://github.com/MysteriumNetwork/api) page, or from docker hub directly:
+As with node itself, latest api version can be downloaded from [releases](https://github.com/MysteriumNetwork/api) page, or from docker hub directly:
 
 ```shell
 # docker pull mysteriumnetwork/mysterium-api
