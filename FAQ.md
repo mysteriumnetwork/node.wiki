@@ -14,7 +14,7 @@ It will download latest version of node
 
 ### Sources
 
-If you are willing to try latest and greatest, you can sources: 
+If you are willing to try latest and greatest, you can fetch sources: 
 ```shell
 # git clone https://github.com/MysteriumNetwork/node.git
 ```
