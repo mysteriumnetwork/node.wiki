@@ -18,3 +18,6 @@ If you are willing to try latest and greatest, you can fetch sources:
 ```shell
 # git clone https://github.com/MysteriumNetwork/node.git
 ```
+### Packages and binaries
+
+Latest stable versions can be found in [releases](https://github.com/MysteriumNetwork/node/releases) section of github.
