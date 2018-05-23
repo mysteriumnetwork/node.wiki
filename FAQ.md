@@ -6,5 +6,5 @@ Frequently asked questions
 
 You can download node image directly from docker hub:
 
-> docker pull mysteriumnetwork/mysterium-node
+   docker pull mysteriumnetwork/mysterium-node
 
