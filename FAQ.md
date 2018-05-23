@@ -4,6 +4,8 @@
 
 [Where I can get Mysterium Network node software?](#where-i-can-get-mysterium-network-node-software)
 
+[How should I run node software?](#how-should-i-run-node-software)
+
 ## What is current state of the project?
 
 Currently project is in alpha state. Meaning that it is still under heavy development. 
@@ -35,3 +37,7 @@ If you are willing to try latest and greatest, you can fetch sources:
 ### Packages and binaries
 
 Latest stable versions can be found in [releases](https://github.com/MysteriumNetwork/node/releases) section of github.
+
+## How should I run node software?
+
+Go to dedicated FAQ section on how to [operate](#node-operation) a node.
