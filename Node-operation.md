@@ -9,6 +9,7 @@ Ensure that You have the latest version:
 # docker pull mysteriumnetwork/mysterium-node
 ```
 
+Run node with openvpn service on port 1194
 ```shell
 # docker run --cap-add NET_ADMIN --net host --publish "1194:1194" --name mysterium-node -d mysteriumnetwork/mysterium-node
 ```
