@@ -10,7 +10,7 @@
 
 [I launched a node, how to know if it is working?](#i-launched-a-node-how-to-know-if-it-is-working)
 
-[In logs I see client's attempts, but it does not fully connect](#)
+[In logs I see client's attempts, but it does not fully connect](#in-logs-i-see-clients-attempts-but-it-does-not-fully-connect)
 
 ## Running node as docker image on Testnet
 
