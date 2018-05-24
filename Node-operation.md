@@ -16,7 +16,7 @@
 
 [I suspect that my firewall blocks access, what to do?](#i-suspect-that-my-firewall-blocks-access-what-to-do)
 
-[I suspect that my hosting provider blocks ports, what to do?](#)
+[I suspect that my hosting provider blocks ports, what to do?](#i-suspect-that-my-hosting-provider-blocks-ports-what-to-do)
 
 [Every time I reboot a host, I see unneeded firewall rules](#every-time-i-reboot-a-host-i-see-unneeded-firewall-rules)
 
@@ -112,6 +112,12 @@ Generic way to do it, provided there are no other interfering rules:
 
 If You compiled a node or client on Your own, check that OpenVPN version on Your system is >= 2.4.4
 
+## I suspect that my hosting provider blocks ports, what to do?
+
+For some hosting providers it is common to open just some pre-defined ports that are commonly user. Try setting any random service to test if incoming UDP port (i.e. 1194) is open. You can try using custom port using `openvpn.port=1234` option.
+
+Sometimes hosting providers block most UDP ports altogether, even outgoing ones. In that case You can still run a node using TCP protocol. You can do that using `-openvpn.proto=TCP` option. 
+
 ## I suspect that my firewall blocks access, what to do?
 
 You can check all firewall rules with these commands:
@@ -154,7 +160,3 @@ If You have multiple identities, You can choose exact identity using `--identity
 
 After node restart, if no `--identity` option is present, last one used will be reused. 
 
-## I suspect that my hosting provider blocks ports, what to do?
-
-For some hosting providers it is common to open just some pre-defined ports that are commonly user. Try setting any random service to test if incoming UDP port (i.e. 1194) is open. You can try using custom port using `openvpn.port=1234` option.
- 
