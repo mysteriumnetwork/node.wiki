@@ -24,6 +24,7 @@
 
 [How should I generate identity for my node?](#how-should-i-generate-identity-for-my-node)
 
+[VPN speed through my node is really low, what can I do?]()
 
 ## Running node as docker image on Testnet
 
@@ -160,3 +161,14 @@ If You have multiple identities, You can choose exact identity using `--identity
 
 After node restart, if no `--identity` option is present, last one used will be reused. 
 
+## VPN speed through my node is really low, what can I do?
+
+Speed is affected by many things. Things to check:
+* What is the speed between You desktop and server host without VPN?
+* What is delay from Your desktop to host?
+* Does Your hosting provider guarantees You a certain minimal throughput?
+* Does the speed depends on the time of day?
+* Do You have free resources on Your host? (idle CPU / free memory)
+
+To achieve best results, client (desktop computer) has to be as close (low delay) as possible. 
+Try a different hosting if speed is constantly low. 
