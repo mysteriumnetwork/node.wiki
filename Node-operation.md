@@ -115,9 +115,9 @@ You can check all firewall rules with these commands:
 
 To completely strip host of firewall rules and chains You can do: 
 ```shell
-iptables -F
-iptables -t nat -F
-iptables -X
+# iptables -F
+# iptables -t nat -F
+# iptables -X
 ```
 
 ## Every time I reboot a host, I see unneeded firewall rules
