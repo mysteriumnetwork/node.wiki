@@ -139,6 +139,7 @@ If You use docker image, it is strongly recommended **not** to store identity in
 ```shell
 # docker run --cap-add NET_ADMIN --net host --publish "1194:1194" -v /home/mysterium-node:/var/lib/mysterium-node --name mysterium-node -d mysteriumnetwork/mysterium-node --identity.passphrase=your_passphrase_here
 ```
+Now You can copy and safely store `/home/mysterium-node/keystore` directory to backup all Your identities. Don't forget to save your passphrase that was used with generated identity, otherwise You will not be able to use that identity or access its wallet.  
 
 ## How should I set a passphrase for node identity ?
 
