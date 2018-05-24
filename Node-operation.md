@@ -20,7 +20,7 @@
 
 [I want to backup / restore my identity, how should I do that?](#i-want-to-backup--restore-my-identity-how-should-i-do-that)
 
-[How I should generate identity for my node?](#how-i-should-generate-identity-for-my-node)
+[How should I generate identity for my node?](#how-should-i-generate-identity-for-my-node)
 
 ## Running node as docker image on Testnet
 
@@ -135,9 +135,13 @@ In some cases, firewall rules that are being introduced by docker package might 
 
 On the first run node generates its identity automatically. Later this identity is reused each time node is started. 
 
-## How I should generate identity for my node?
+## How should I set a passphrase for node identity ?
 
-By default, generated identity is not protected with password, that is password is an empty string. If You want to generate password protected identity You can use cli client for this:
+By default, generated identity is not protected with any password, that is password is an empty string. If You want to generate a password protected identity You can add `--identity.passphrase` to running command:
 ```shell
-# 
+# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" --name mysterium-node -d mysteriumnetwork/mysterium-node --identity.passphrase=your_passphrase_here
 ```
+If You have multiple identities, You can choose exact identity using `--identity` option. If no identity exists, new one will be created automatically. 
+
+After node restart, if no `--identity` option is present, last one used will be reused. 
+
