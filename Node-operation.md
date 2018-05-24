@@ -12,11 +12,11 @@
 
 [In logs I see client's attempts, but it does not fully connect](#in-logs-i-see-clients-attempts-but-it-does-not-fully-connect)
 
+[What OpenVPN version is required?](#what-openvpn-version-is-required)
+
 [I suspect that my firewall blocks access, what to do?](#i-suspect-that-my-firewall-blocks-access-what-to-do)
 
 [Every time I reboot a host, I see unneeded firewall rules](#every-time-i-reboot-a-host-i-see-unneeded-firewall-rules)
-
-[What OpenVPN version is required?]()
 
 ## Running node as docker image on Testnet
 
