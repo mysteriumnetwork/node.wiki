@@ -16,11 +16,14 @@
 
 [I suspect that my firewall blocks access, what to do?](#i-suspect-that-my-firewall-blocks-access-what-to-do)
 
+[I suspect that my hosting provider blocks ports, what to do?](#)
+
 [Every time I reboot a host, I see unneeded firewall rules](#every-time-i-reboot-a-host-i-see-unneeded-firewall-rules)
 
 [I want to backup / restore my identity, how should I do that?](#i-want-to-backup--restore-my-identity-how-should-i-do-that)
 
 [How should I generate identity for my node?](#how-should-i-generate-identity-for-my-node)
+
 
 ## Running node as docker image on Testnet
 
@@ -151,3 +154,7 @@ If You have multiple identities, You can choose exact identity using `--identity
 
 After node restart, if no `--identity` option is present, last one used will be reused. 
 
+## I suspect that my hosting provider blocks ports, what to do?
+
+For some hosting providers it is common to open just some pre-defined ports that are commonly user. Try setting any random service to test if incoming UDP port (i.e. 1194) is open. You can try using custom port using `openvpn.port=1234` option.
+ 
