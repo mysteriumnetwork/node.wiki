@@ -18,6 +18,10 @@
 
 [Every time I reboot a host, I see unneeded firewall rules](#every-time-i-reboot-a-host-i-see-unneeded-firewall-rules)
 
+[I want to backup / restore my identity, how should I do that?](#i-want-to-backup--restore-my-identity-how-should-i-do-that)
+
+[How I should generate identity for my node?](#how-i-should-generate-identity-for-my-node)
+
 ## Running node as docker image on Testnet
 
 Ensure that You have the latest version:
@@ -126,3 +130,14 @@ Depending on Linux distribution You run, there might be different default firewa
 Sometimes You might need to change / disable certain default policies. See respective firewall documentation of Your OS. 
 
 In some cases, firewall rules that are being introduced by docker package might interfere with Mysterium Network node rules (such as in Centos7 for example).  In that case try changing conflicting rules or disable extended firewall rules by docker altogether. This might be achieved passing `--iptables=false` option before starting docker service. 
+
+## I want to backup / restore my identity, how should I do that?
+
+On the first run node generates its identity automatically. Later this identity is reused each time node is started. 
+
+## How I should generate identity for my node?
+
+By default, generated identity is not protected with password, that is password is an empty string. If You want to generate password protected identity You can use cli client for this:
+```shell
+# 
+```
