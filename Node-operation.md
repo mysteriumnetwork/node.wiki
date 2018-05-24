@@ -62,7 +62,7 @@ Mysterium team created client software called "Mysterion" and it is available [h
 
 You can fill out a [form](https://docs.google.com/forms/d/e/1FAIpQLSfrqlGA2CwEzl24jjHsWC1b6IFcp-H5P6sx5d3j226PYNCgDQ/viewform) for our alpha test client. 
 
-You can also use lightweight cli client available form node repository. If you have node sources you can try running: 
+You can also use lightweight cli client available from node repository. If you have node sources you can try running: 
 ```shell
 # cd github.com/mysterium/node
 # ./bin/client_build; ./bin/client_run_cli
