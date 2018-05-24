@@ -12,6 +12,9 @@
 
 [In logs I see client's attempts, but it does not fully connect](#in-logs-i-see-clients-attempts-but-it-does-not-fully-connect)
 
+[I suspect that my firewall blocks access, what to do?]()
+
+
 [What OpenVPN version is required?]()
 
 ## Running node as docker image on Testnet
@@ -91,7 +94,23 @@ enable ip_forward if disabled:
 # sysctl -w net.ipv4.ip_forward=1
 ```
 
- 
 ## What OpenVPN version is required?
 
-If You compiled node or client on Your own, check that OpenVPN version on Your system is >= 2.4.4
+If You compiled a node or client on Your own, check that OpenVPN version on Your system is >= 2.4.4
+
+## I suspect that my firewall blocks access, what to do?
+
+You can check all firewall rules with these commands:
+```shell
+# iptables -L -n
+# iptables -L -n -t nat
+```
+
+To completely strip host of firewall rules You can do: 
+```shell
+# flush all chains
+iptables -F
+iptables -t nat -F
+# delete all chains
+iptables -X
+```
