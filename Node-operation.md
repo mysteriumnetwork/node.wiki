@@ -94,7 +94,13 @@ enable ip_forward if disabled:
 ```shell
 # sysctl -w net.ipv4.ip_forward=1
 ```
+It also might be that default firewall forward policy is set to `DROP`. In that case try setting it to `ACCEPT`. 
+Generic way to do it, provided there are no other interfering rules: 
 
+```shell
+# iptables -P FORWARD ACCEPT
+```
+  
 ## What OpenVPN version is required?
 
 If You compiled a node or client on Your own, check that OpenVPN version on Your system is >= 2.4.4
