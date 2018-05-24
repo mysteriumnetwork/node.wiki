@@ -164,7 +164,7 @@ After node restart, if no `--identity` option is present, last one used will be 
 ## VPN speed through my node is really low, what can I do?
 
 Speed is affected by many things. Things to check:
-* What is the speed between You desktop and server host without VPN?
+* What is the speed between Your desktop and server host without VPN?
 * What is delay from Your desktop to host?
 * Does Your hosting provider guarantees You a certain minimal throughput?
 * Does the speed depends on the time of day?
