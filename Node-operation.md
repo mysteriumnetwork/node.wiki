@@ -12,9 +12,9 @@
 
 [In logs I see client's attempts, but it does not fully connect](#in-logs-i-see-clients-attempts-but-it-does-not-fully-connect)
 
-[I suspect that my firewall blocks access, what to do?](i-suspect-that-my-firewall-blocks-access-what-to-do)
+[I suspect that my firewall blocks access, what to do?](#i-suspect-that-my-firewall-blocks-access-what-to-do)
 
-[Every time I reboot a host, I see unneeded firewall rules]()
+[Every time I reboot a host, I see unneeded firewall rules](#every-time-i-reboot-a-host-i-see-unneeded-firewall-rules)
 
 [What OpenVPN version is required?]()
 
@@ -119,4 +119,4 @@ iptables -X
 Depending on Linux distribution You run, there might be different default firewall policies. 
 Sometimes You might need to change / disable certain default policies. See respective firewall documentation of Your OS. 
 
-In some cases, firewall rules that are being introduced by docker package might interfere with Mysterium Network node rules (such as in Centos7 for example).  In that case try changing conflicting rules or disable extended firewall rules by docker altogether. This might be achieved passing '--iptables=false' option before starting docker service. 
+In some cases, firewall rules that are being introduced by docker package might interfere with Mysterium Network node rules (such as in Centos7 for example).  In that case try changing conflicting rules or disable extended firewall rules by docker altogether. This might be achieved passing `--iptables=false` option before starting docker service. 
