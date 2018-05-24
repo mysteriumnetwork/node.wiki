@@ -133,7 +133,12 @@ In some cases, firewall rules that are being introduced by docker package might 
 
 ## I want to backup / restore my identity, how should I do that?
 
-On the first run node generates its identity automatically. Later this identity is reused each time node is started. 
+On the first run node generates its identity automatically. Later this identity is reused each time node is started. If You run Mysterium Network node from sources, binaries or deb packages You can find Your identity in keystore directory in Your home directory (i.e. `~/.keystore`).
+
+If You use docker image, it is strongly recommended **not** to store identity inside docker container (since You might need to remove contained in order to upgrade), but to mount Your keystore from Your host to container using `-v host_volume:container_volume` option  as follows: 
+```shell
+# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" -v /home/mysterium-node:/var/lib/mysterium-node --name mysterium-node -d mysteriumnetwork/mysterium-node --identity.passphrase=your_passphrase_here
+```
 
 ## How should I set a passphrase for node identity ?
 
