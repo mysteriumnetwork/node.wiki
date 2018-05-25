@@ -1,6 +1,12 @@
+## Running node
+
 [Running node as docker image](#running-node-as-docker-image)
 
 [What are system requirements to run a node](#node-system-requirements)
+
+[What OpenVPN version is required?](#what-openvpn-version-is-required)
+
+## Common issues
 
 [I am getting "403 Forbidden" error](#i-am-getting-403-forbidden-error)
 
@@ -11,8 +17,6 @@
 [I launched a node, how to know if it is working?](#i-launched-a-node-how-to-know-if-it-is-working)
 
 [In logs I see client's attempts, but it does not fully connect](#in-logs-i-see-clients-attempts-but-it-does-not-fully-connect)
-
-[What OpenVPN version is required?](#what-openvpn-version-is-required)
 
 [I suspect that my firewall blocks access, what to do?](#i-suspect-that-my-firewall-blocks-access-what-to-do)
 
@@ -49,6 +53,10 @@ Since Mysterium Network node is written in `go` its memory footprint is quite sm
 Minimum resources we tested with was 1GB of RAM. 
 
 It is suggested to run a node on a decent network connection to give VPN users best experiance. 
+  
+## What OpenVPN version is required?
+
+If You compiled a node or client on Your own, check that OpenVPN version on Your system is >= 2.4.4
 
 ## I am getting "403 Forbidden" error
 
@@ -108,10 +116,6 @@ Generic way to do it, provided there are no other interfering rules:
 ```shell
 # iptables -P FORWARD ACCEPT
 ```
-  
-## What OpenVPN version is required?
-
-If You compiled a node or client on Your own, check that OpenVPN version on Your system is >= 2.4.4
 
 ## I suspect that my hosting provider blocks ports, what to do?
 
