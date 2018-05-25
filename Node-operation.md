@@ -26,9 +26,9 @@
 
 [I want to backup / restore my identity, how should I do that?](#i-want-to-backup--restore-my-identity-how-should-i-do-that)
 
-[How should I generate identity for my node?](#how-should-i-generate-identity-for-my-node)
+[How should I generate identity for my node?](#how-should-i-set-a-passphrase-for-node-identity)
 
-[VPN speed through my node is really low, what can I do?]()
+[VPN speed through my node is really low, what can I do?](#vpn-speed-through-my-node-is-really-low-what-can-i-do)
 
 ## Running node as docker image on Testnet
 
@@ -155,7 +155,7 @@ If You use docker image, it is strongly recommended **not** to store identity in
 ```
 Now You can copy and safely store `/home/mysterium-node/keystore` directory to backup all Your identities. Don't forget to save your passphrase that was used with generated identity, otherwise You will not be able to use that identity or access its wallet.  
 
-## How should I set a passphrase for node identity ?
+## How should I set a passphrase for node identity?
 
 By default, generated identity is not protected with any password, that is password is an empty string. If You want to generate a password protected identity You can add `--identity.passphrase` to running command:
 ```shell
