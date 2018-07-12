@@ -37,10 +37,25 @@ Ensure that You have the latest version:
 # docker pull mysteriumnetwork/mysterium-node
 ```
 
-Run node with OpenVPN service on port 1194
+Run node with VPN service on port 1194
 ```shell
-# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" --name mysterium-node -d mysteriumnetwork/mysterium-node
+# docker run --cap-add NET_ADMIN --net host --publish "1194:1194/udp" --name mysterium-node --rm mysteriumnetwork/mysterium-node --agreed-terms-and-conditions
 ```
+
+**Note1.**
+By adding `--agreed-terms-and-conditions` command line option you accept our [Terms & Conditions](https://github.com/MysteriumNetwork/node/TERMS.md)
+
+**Note2.**
+It's mandatory to run container with `--net host` to correctly detect VPN service ip which needs to be published to clients, assuming that host has external interface with public ip
+
+**Note3.**
+It's mandatory to run container with `--net default --publish "1194:1194/udp"`, assuming that host machines is Windows/OSX. We support `--net host` only if host machine is Linux.
+
+**Note4.**
+It's mandatory to run container with --net default --publish "1194:1194/udp" and do port forwarding PUBLIC_IP:1194 -> NODE_IP:1194, assuming that host doesn't have external interface with public ip.
+E.g. My publicly visible ip is [78.X.Y.Z] and my laptop's local ip [192.168.1.102], so I port forwarded 78.X.Y.Z:1194 -> 192.168.1.102:1194 in router, which I have access to. 
+
+
 ## Node system requirements
 
 Current node binaries should run on x86-64 linux architecture. Other architectures might work, but are not being tested.
