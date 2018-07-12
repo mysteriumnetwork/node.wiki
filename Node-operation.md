@@ -70,16 +70,16 @@ Not at the moment, but we will make our discovery service more open to 3rd party
 
 ## What client software to use with Mysterium Network node?
 
-Mysterium team created client software called "Mysterion" and it is available [here](https://github.com/MysteriumNetwork/mysterion). It is in active development and currently is available only via github sources. Currently just our alpha testers are able to download binary package for macOS. 
+Mysterium team created client software called **Mysterion** and it is available [here](https://github.com/MysteriumNetwork/mysterion/releases). It is in active development and currently is available only for macOS. 
 
 You can fill out a [form](https://docs.google.com/forms/d/e/1FAIpQLSfrqlGA2CwEzl24jjHsWC1b6IFcp-H5P6sx5d3j226PYNCgDQ/viewform) for our alpha test client. 
 
-You can also use lightweight cli client available from node repository. If you have node sources you can try running: 
+You can also use lightweight CLI client available from Mysterium Node repository. If you have node sources you can try running: 
 ```shell
 # cd github.com/mysterium/node
 # ./bin/client_build; ./bin/client_run_cli
 ```
-Currently only macOS is properly supported, but other platforms 
+Currently only macOS is properly supported, but other platforms coming soon
 
 ## I launched a node, how to know if it is working?
 
