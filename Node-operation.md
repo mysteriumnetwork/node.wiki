@@ -60,7 +60,7 @@ If You compiled a node or client on Your own, check that OpenVPN version on Your
 
 ## I am getting "403 Forbidden" error
 
-This usually means that You are trying to connect to wrong discovery service or service itself is closed for Your IP
+This usually means that You are trying to connect use discovery service which is closed for Your IP
 
 Consider running Your own discovery at the moment which is available [here](https://github.com/MysteriumNetwork/api)
 
