@@ -75,13 +75,11 @@ If You compiled a node or client on Your own, check that OpenVPN version on Your
 
 ## I am getting "403 Forbidden" error
 
-This usually means that You are trying to connect use discovery service which is closed for Your IP
-
-Consider running Your own discovery at the moment which is available [here](https://github.com/MysteriumNetwork/api)
-
 If you see the message "identity is not registered" for the 403 error, that means that you are trying to connect with an unregistered identity. 
 
-You need to finish the registration process to allow using this identity. 
+You need to finish registration process for your identity to be accepted. 
+
+This error might also mean that you are connecting to discovery service which is closed for Your IP, either because someone from your IP was abusing the service or due to load issues.
 
 ## Can You whitelist my node's IP for Testnet?
 
