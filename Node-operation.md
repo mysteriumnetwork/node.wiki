@@ -79,6 +79,10 @@ This usually means that You are trying to connect use discovery service which is
 
 Consider running Your own discovery at the moment which is available [here](https://github.com/MysteriumNetwork/api)
 
+If you see the message "identity is not registered" for the 403 error, that means that you are trying to connect with an unregistered identity. 
+
+You need to finish the registration process to allow using this identity. 
+
 ## Can You whitelist my node's IP for Testnet?
 
 Not at the moment, but we will make our discovery service more open to 3rd party node testers soon.
