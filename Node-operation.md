@@ -63,7 +63,7 @@ We test our docker images on Ubuntu 16.04, Debian 9 and CentOS 7.
 
 To be able to run docker image, Your OS should support docker. This usually means that Your OS should have linux kernel version >= 3.10
 
-Since Mysterium Network node is written in `go` its memory footprint is quite small. Most of the resources will be consumed by OpenVPN and system itself. 
+Since Mysterium Network node is written in `go` its memory footprint is quite small. Most of the resources will be consumed by OpenVPN, Ethereum wallet (integrated into our binary) and system itself. 
 
 Minimum resources we tested with was 1GB of RAM. 
 
