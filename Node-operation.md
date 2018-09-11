@@ -83,11 +83,11 @@ This error might also mean that you are connecting to discovery service which is
 
 ## Can You whitelist my node's IP for Testnet?
 
-Not at the moment, but we will make our discovery service more open to 3rd party node testers soon.
+Discovery is already open for all nodes willing to test the service.
 
 ## What client software to use with Mysterium Network node?
 
-Mysterium team created client software called **Mysterion** and it is available [here](https://github.com/MysteriumNetwork/mysterion/releases). It is in active development and currently is available only for macOS. 
+Mysterium team created client software called **Mysterium VPN** and it is available [here](https://github.com/mysteriumnetwork/mysterium-vpn/releases). 
 
 You can fill out a [form](https://docs.google.com/forms/d/e/1FAIpQLSfrqlGA2CwEzl24jjHsWC1b6IFcp-H5P6sx5d3j226PYNCgDQ/viewform) for our alpha test client. 
 
@@ -96,7 +96,6 @@ You can also use lightweight CLI client available from Mysterium Node repository
 # cd github.com/mysterium/node
 # ./bin/client_build; ./bin/client_run_cli
 ```
-Currently only macOS is properly supported, but other platforms coming soon
 
 ## I launched a node, how to know if it is working?
 
