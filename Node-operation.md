@@ -34,12 +34,12 @@
 
 Ensure that You have the latest version:
 ```shell
-# docker pull mysteriumnetwork/mysterium-node
+# docker pull mysteriumnetwork/myst
 ```
 
 Run node with VPN service on port 1194
 ```shell
-# docker run --cap-add NET_ADMIN --net host --publish "1194:1194/udp" --name mysterium-node --rm mysteriumnetwork/mysterium-node --agreed-terms-and-conditions
+# docker run --cap-add NET_ADMIN --net host --publish "1194:1194/udp" --name myst --rm mysteriumnetwork/myst service --agreed-terms-and-conditions
 ```
 
 **Note1.**
@@ -103,9 +103,9 @@ Best is to test with a client. Still there are other ways to be reasonably sure.
 If you run your node via docker, check its status and logs: 
 ```shell
 # docker ps
-# docker logs -f mysterium-node
+# docker logs -f myst
 ```
-You should see `mysterium-node` container running. If not, check the logs. You should see something like this: 
+You should see `myst` container running. If not, check the logs. You should see something like this: 
 ```
 ...
 [Mysterium.api] Identity registered: 0x4cd126119cd14e38c90e34dd8b6e0e2174b71123
@@ -167,7 +167,7 @@ On the first run node generates its identity automatically. Later this identity 
 
 If You use docker image, it is strongly recommended **not** to store identity inside docker container (since You might need to remove container in order to upgrade), but to mount Your keystore from Your host to container using `-v host_volume:container_volume` option  as follows: 
 ```shell
-# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" -v /home/mysterium-node:/var/lib/mysterium-node --name mysterium-node -d mysteriumnetwork/mysterium-node --identity.passphrase=your_passphrase_here
+# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" -v /home/mysterium-node:/var/lib/mysterium-node --name myst -d mysteriumnetwork/myst service --identity.passphrase=your_passphrase_here
 ```
 Now You can copy and safely store `/home/mysterium-node/keystore` directory to backup all Your identities. Don't forget to save your passphrase that was used with generated identity, otherwise You will not be able to use that identity or access its wallet.  
 
@@ -175,7 +175,7 @@ Now You can copy and safely store `/home/mysterium-node/keystore` directory to b
 
 By default, generated identity is not protected with any password, that is password is an empty string. If You want to generate a password protected identity You can add `--identity.passphrase` to running command:
 ```shell
-# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" --name mysterium-node -d mysteriumnetwork/mysterium-node --identity.passphrase=your_passphrase_here
+# docker run --cap-add NET_ADMIN --net host --publish "1194:1194" --name myst -d mysteriumnetwork/myst service --identity.passphrase=your_passphrase_here
 ```
 If You have multiple identities, You can choose exact identity using `--identity` option. If no identity exists, new one will be created automatically. 
 
