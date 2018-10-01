@@ -7,14 +7,14 @@ We want to aid the development of easy and secure access to the distributed Myst
 
 Mysterium Node is just one element in a toolkit. Currently we develop and maintain a VPN API called **TequilAPI**, which is a part of distributed Mysterium Node. This TequilAPI can be used in different VPN clients that need access to Mysterium Network, see documentation [here](http://tequilapi.mysterium.network/).
 
-We are also developing a proof of concept client. We call it **Mysterion** and it is also completely open-sourced. You can get it [here](https://github.com/MysteriumNetwork/mysterion/releases). 
+We are also developing a proof of concept client. We call it **MysteriumVpn** and it is also completely open-sourced. You can get it [here](https://github.com/mysteriumnetwork/mysterium-vpn/releases). 
 
 We encourage everyone to download the node software, try it out and give us Your feedback. We looking forward to your contributions. 
 
-[FAQ](https://github.com/MysteriumNetwork/node/wiki/FAQ)
+[FAQ](https://github.com/mysteriumnetwork/node/wiki/FAQ)
 
-[Links](https://github.com/MysteriumNetwork/node/wiki/Links)
+[Links](https://github.com/mysteriumnetwork/node/wiki/Links)
 
-[Node operation](https://github.com/MysteriumNetwork/node/wiki/Node-operation)
+[Node operation](https://github.com/mysteriumnetwork/node/wiki/Node-operation)
 
 [Testnet dashboard](https://testnet.mysterium.network/)
