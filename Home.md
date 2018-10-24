@@ -18,3 +18,5 @@ We encourage everyone to download the node software, try it out and give us Your
 [Node operation](https://github.com/mysteriumnetwork/node/wiki/Node-operation)
 
 [Testnet dashboard](https://testnet.mysterium.network/)
+
+[Research](https://github.com/mysteriumnetwork/node/wiki/Research)
