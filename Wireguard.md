@@ -2,7 +2,7 @@
 SPIKE to ingrate Wireguard into Mysterium Network node
 ======================================================
 
-Created by Antanas Masevičius
+Initial version by Antanas Masevičius
 
 This spike investigates possibility to use WG as an alternative VPN service. We want to be sure that WG can be integrated into our core and ported / used in all major platforms: Windows, Linux, Darwin, iOS and Android.
 
