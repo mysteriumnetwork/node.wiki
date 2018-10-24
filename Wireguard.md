@@ -1,9 +1,6 @@
-Mysterium Network : Wireguard SPIKE  
 
-1.  [Mysterium Network](index.html)
-
-Mysterium Network : Wireguard SPIKE
-===================================
+SPIKE to ingrate Wireguard into Mysterium Network node
+======================================================
 
 Created by Antanas Masevicius, last modified on Sep 19, 2018
 
