@@ -2,7 +2,7 @@
 SPIKE to ingrate Wireguard into Mysterium Network node
 ======================================================
 
-Created by Antanas Masevicius, last modified on {{ file.mtime }}
+Created by Antanas Masevičius
 
 This spike investigates possibility to use WG as an alternative VPN service. We want to be sure that WG can be integrated into our core and ported / used in all major platforms: Windows, Linux, Darwin, iOS and Android.
 
@@ -118,7 +118,7 @@ There also might be two different approaches handling multiple peers (clients) b
 
 ### Android version
 
-There is working client in play store, that uses user space for not supported kernels.
+There is a working client in play store, that uses user space for not supported kernels.
 
 [https://github.com/WireGuard/wireguard-android](https://github.com/WireGuard/wireguard-android)
 
@@ -142,4 +142,10 @@ Userspace WG, implemented by wireguard-go, would use named pipes to manage wg tu
 
 ### iOS version
 
-Development in progress, also uses golang bridge to call wireguard-go from swift codebase.
+Development in progress, also uses golang bridge to call wireguard-go from swift codebase. Implementation is plain and simple. There is still no version in App store, but compiling from source works as expected.
+
+### Conclusion 
+
+Mysterium team sees Wireguard as a good PT (pluggable transport) option. Also, it looks to be the best option for mobile platforms to be supported along with Myst node. Despite that OpenVPN3 library integration to node is also possible, its size and complexity is out-weighted by Wireguard simplicity and performance. 
+
+We chose to implement WG on mobile platforms before working on OpenVPN3
