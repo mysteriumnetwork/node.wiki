@@ -14,6 +14,22 @@ All major wireguard related projects are hosted at [https://git.zx2c4.com/](http
 
 Bit outdated todo list exists: [https://www.wireguard.com/todo/](https://www.wireguard.com/todo/)
 
+* [Features](#features)
+* [Cons](#cons)
+* [Wireguard security model](#wireguard-security-model)
+   * [Key exchange](#key-exchange)
+   * [timers](#timers)
+   * [Post-Quantum PQ resistance](#post-quantum-pq-resistance)
+   * [DOS resistance](#dos-resistance)
+   * [Encryption](#encryption)
+   * [Obfuscation](#obfuscation)
+* [Linux version](#linux-version)
+* [Android version](#android-version)
+* [Darwin version](#darwin-version)
+* [Windows version](#windows-version)
+* [iOS version](#ios-version)
+* [Conclusion](#conclusion)
+
 ### Features
 
 Stealthy - no excessive signalling chat
