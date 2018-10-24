@@ -14,6 +14,9 @@ All major wireguard related projects are hosted at [https://git.zx2c4.com/](http
 
 Bit outdated todo list exists: [https://www.wireguard.com/todo/](https://www.wireguard.com/todo/)
 
+TOC
+===
+
 * [Features](#features)
 * [Cons](#cons)
 * [Wireguard security model](#wireguard-security-model)
@@ -124,7 +127,7 @@ Most of the work would probably be with managing peer data and accounting for se
 
 There is alternative way to manage WG via AF\_NETLINK socket, but its not documented and we would need to understand how it works through tools/ipc.c (_kernel\_set\_device()_) calls.
 
-Managed to find netlink library for wg, what looks to be on a right track: [https://github.com/mdlayher/wireguardctrl](https://github.com/mdlayher/wireguardctrl) it is developed by high profile coder ![(smile)](images/icons/emoticons/smile.png)
+Managed to find netlink library for wg, what looks to be on a right track: [https://github.com/mdlayher/wireguardctrl](https://github.com/mdlayher/wireguardctrl) it is developed by high profile coder 😄 
 
 discussion here: [https://lists.zx2c4.com/pipermail/wireguard/2018-July/003139.html](https://lists.zx2c4.com/pipermail/wireguard/2018-July/003139.html)
 
