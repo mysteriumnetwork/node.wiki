@@ -1,1 +1,1 @@
-[Wireguard SPIKE](wireguard support for Mysterium node)
+[Wireguard support for Mysterium node](#wireguard-spike)
