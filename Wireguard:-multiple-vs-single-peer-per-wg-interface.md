@@ -1,7 +1,3 @@
-Mysterium Network : Wireguard: multiple vs single wg interface for peers  
-
-1.  [Mysterium Network](index.html)
-
 Mysterium Network : Wireguard: multiple vs single wg interface for peers
 ========================================================================
 
