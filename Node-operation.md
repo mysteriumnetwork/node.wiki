@@ -39,7 +39,7 @@ Ensure that You have the latest version:
 
 Run node with VPN service on port 1194
 ```shell
-# docker run --cap-add NET_ADMIN --net host --name myst --rm mysteriumnetwork/myst service --agreed-terms-and-conditions
+# docker run --cap-add NET_ADMIN --net host --name myst --rm mysteriumnetwork/myst service --agreed-terms-and-conditions --openvpn.port 1194
 ```
 
 **Note1.**
@@ -116,7 +116,7 @@ It means that node successfully registered to discovery and its service proposal
 
 ## In logs I see client's attempts, but it does not fully connect
 
-There might be many things, but most frequent is firewall. If You run node via docker image, check that _ip_forwarding_ is enabled on a host and that UDP service port (1194 by default) is allowed from outside. 
+There might be many things, but most frequent is firewall. If You run node via docker image, check that _ip_forwarding_ is enabled on a host and that UDP service port (specified by `openvpn.port` flag) is allowed from outside. 
 
 check ip_forward status:
 ```shell
@@ -135,7 +135,7 @@ Generic way to do it, provided there are no other interfering rules:
 
 ## I suspect that my hosting provider blocks ports, what to do?
 
-For some hosting providers it is common to open just some pre-defined ports that are commonly used. Try setting any random service to test if incoming UDP port (i.e. 1194) is open. You can try using custom port using `openvpn.port=1234` option.
+For some hosting providers it is common to open just some pre-defined ports that are commonly used. Try setting any random service to test if incoming UDP port (specified by `openvpn.port` flag) is open. You can try using custom port using `openvpn.port=1234` option.
 
 Sometimes hosting providers block most UDP ports altogether, even outgoing ones. In that case You can still run a node using TCP protocol. You can do that using `-openvpn.proto=TCP` option. 
 
