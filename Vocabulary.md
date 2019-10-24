@@ -27,8 +27,8 @@ Mysterium Network smart contracts are deployed on Ethereum blockchain network wi
 ### Transactor
 
 ### Registrar
+
 ### Payment channel
 
-### 
 
 
