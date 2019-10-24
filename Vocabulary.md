@@ -1,4 +1,34 @@
+## Main Mysterium Network Terms 
+
 ### Node
 
 Software which represents Mysterium Network element responsible for either providing or consuming network service.
+Such node can be run on your raspberry, desktop, mobile, docker or on any debian server using debian package. On mobile only service consumption is possible.
+
+### Consumer
+
+Node using Mysterium Network services is called a Consumer. 
+
+### Provider
+
+Node providing service inside Mysterium Network is called a Provider. 
+Currently node can operate either as a Provider or as a Consumer at the same time.
+
+## Payment subsystem 
+
+### Mysterium Network smart contracts
+
+Mysterium Network smart contracts are deployed on Ethereum blockchain network with sources available [here.](https://etherscan.io/address/0xa645264C5603E96c3b0B078cdab68733794B0A71#code)
+
+### MYST token
+
+### Accountant
+
+### Transactor
+
+### Registrar
+### Payment channel
+
+### 
+
 
