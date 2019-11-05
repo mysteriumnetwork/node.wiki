@@ -22,7 +22,11 @@ Mysterium Network smart contracts are deployed on Ethereum blockchain network wi
 
 ### MYST token
 
+MYST token is ERC20 token deployed as smart contract on Ethereum blockchain. We aim to use this token as a means to pay for services on Mysterium Network. 
+
 ### Accountant
+
+
 
 ### Transactor
 
