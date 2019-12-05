@@ -1,5 +1,9 @@
 ## Main Mysterium Network Terms 
 
+### Blockchain
+
+Mysterium network uses Ethereum blockchain (BC) for transaction settlements. 
+
 ### Node
 
 Software which represents Mysterium Network element responsible for either providing or consuming network service.
@@ -29,16 +33,27 @@ MYST token is ERC20 token deployed as smart contract on Ethereum blockchain. We 
 MN network component controlling consumer promises to provider. Accountant performs following functions:
 
   - Maintains internal node balance
-  - Constantly synchronises with blockchain and updates balances
+  - Constantly synchronises with blockchain and updates balances. It does this by subscribing to events from BC
   - Validates consumer promises for providers
   - Aggregates and settles promises to blockchain
   - Provides balance information for nodes
 
 ### Transactor
 
-### Registrar
+Settles transactions for Providers. Takes MYST tokens from Provider and calls Accountant smart contracts to settle Provider transactions. Provider has to have its own ETH to perform transactions to BC.
+
+### Registry
+
+Accepts identity registration requests from nodes, transactor or accountant operators. 
 
 ### Payment channel
+
+Smart contract deployed by Registry SC for each registered identity. Identity registration is initiated by a node. Payment channel keeps escrow which will be used for payment in mysterium network.
+
+### Payment channel topup 
+
+Transaction to blockchain in order to transfer tokens to payment channel.
+
 
 
 
