@@ -29,9 +29,10 @@ MYST token is ERC20 token deployed as smart contract on Ethereum blockchain. We 
 MN network component controlling consumer promises to provider. Accountant performs following functions:
 
   - Maintains internal node balance
-  - Constantly synchronises 
+  - Constantly synchronises with blockchain and updates balances
   - Validates consumer promises for providers
-  - 
+  - Aggregates and settles promises to blockchain
+  - Provides balance information for nodes
 
 ### Transactor
 
