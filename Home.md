@@ -5,20 +5,12 @@ a VPN network which could provide better privacy and anonymity. We strive to dev
 
 We want to aid the development of easy and secure access to the distributed Mysterium Network, providing security and anonymity for their users. 
 
-Mysterium Node is just one element in a toolkit. Currently we develop and maintain a VPN API called **TequilAPI**, which is a part of distributed Mysterium Node. This TequilAPI can be used in different VPN clients that need access to Mysterium Network, see documentation [here](http://tequilapi.mysterium.network/).
+## Stable Version (4.2.1)
 
-We are also developing a proof of concept client. We call it **MysteriumVpn** and it is also completely open-sourced. You can get it [here](https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases). 
+<a href="https://linkify.me/aetgx4f"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/aetgx4f">Mysterium VPN for Windows</a>
 
-We encourage everyone to download the node software, try it out and give us Your feedback. We looking forward to your contributions. 
 
-[FAQ](https://github.com/mysteriumnetwork/node/wiki/FAQ)
+<a href="https://mysterium.network/?github_redirect=1&platform=mac"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mysterium.network/?github_redirect=1&platform=mac">Mysterium VPN for Mac</a>
 
-[Links](https://github.com/mysteriumnetwork/node/wiki/Links)
 
-[Node operation](https://github.com/mysteriumnetwork/node/wiki/Node-operation)
-
-[Testnet dashboard](https://testnet.mysterium.network/)
-
-[Research](https://github.com/mysteriumnetwork/node/wiki/Research)
-
-[Vocabulary](https://github.com/mysteriumnetwork/node/wiki/Vocabulary)
+<a href="https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/download/4.2.1/mysterium-vpn-desktop_4.2.1_amd64.deb"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/download/4.2.1/mysterium-vpn-desktop_4.2.1_amd64.deb">Mysterium VPN for Linux</a>
