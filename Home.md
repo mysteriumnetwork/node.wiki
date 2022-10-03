@@ -7,7 +7,7 @@ We want to aid the development of easy and secure access to the distributed Myst
 
 ## Stable Version (4.2.1)
 
-<a href="https://linkify.me/aetgx4f"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/aetgx4f">Mysterium VPN for Windows</a>
+<a href="https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip">Mysterium VPN for Windows</a>
 
 
 <a href="https://mysterium.network/?github_redirect=1&platform=mac"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mysterium.network/?github_redirect=1&platform=mac">Mysterium VPN for Mac</a>
